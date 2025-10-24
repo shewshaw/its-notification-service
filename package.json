@@ -1,0 +1,31 @@
+{
+  "name": "its-assignment",
+  "version": "1.0.0",
+  "description": "Minimal Notification Service (Express + TypeScript) with MongoDB (local Docker)",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "worker": "ts-node-dev --respawn --transpile-only src/worker/worker.ts",
+    "dev": "MOCK_PROVIDER=true ts-node-dev --respawn --transpile-only src/server.ts",
+    "worker:mock": "MOCK_PROVIDER=true ts-node-dev --respawn --transpile-only src/worker/worker.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^8.1.0",
+    "mongodb": "^5.8.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.17",
+    "@types/node": "^20.5.1",
+    "@types/uuid": "^9.0.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.5.6"
+  }
+}
